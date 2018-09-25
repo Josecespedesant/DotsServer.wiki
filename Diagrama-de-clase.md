@@ -1,0 +1,1 @@
+Aquì va la imagen
