@@ -1,18 +1,5 @@
 # Descripción del problema
 
-Dots es un juego multiplayer. El juego consiste en una malla de puntos donde el jugador puede unir dichos
-puntos mediante un segmento de línea por turno. El objetivo del juego es formar figuras geométricas para
-obtener puntos. El jugador que complete una o más figuras geométricas con el segmento de su turno, obtendrá
-los puntos según la figura formada y la cantidad de figuras.
-
-Las figuras geométricas tienen diferentes puntajes según la cantidad de segmentos que las compongan y su
-forma. Cada segmento vale dos puntos. Cuando una figura se cierra, el área dentro de esta cambia de color y
-no puede utilizarse más (es decir ningún jugador puede unir puntos en el área interna).
-Dots es un juego multiplayer. Hay un servidor central que consiste en una aplicación en Java que escucha las
-conexiones entrantes por un Socket. Cada aplicación cliente se ejecuta en una computadora y se conecta por
-socket al servidor. Cuando el juego va a iniciar, el servidor recibe la petición del cliente y lo ingresa en una cola. En el momento que hayan dos o más jugadores, empieza el juego. Únicamente juegan dos jugadores a la
-vez.
-
-El servidor lleva el control completo del juego. Los clientes únicamente grafican lo que el servidor les envían.
-Los clientes a su vez envían las acciones que realicen al servidor, el cual se encarga de mantener el estado del
-juego completo. Toda la comunicación entre cliente y servidor es en formato JSON.
+  El juego a desarrollar en este proyecto se llama Dots, el cual consiste en un tablero que contiene una malla de puntos los cuales los jugadores pueden unir estos puntos por medio de líneas. El objetivo del juegos es que por medio de estas líneas los jugadores pueden formar figuras geométricas y de esa manera obtener puntos. Ganará el jugador que obtenga más puntos al final del juego, para ello se toma en cuenta la cantidad de figuras geométricas formadas y las formas de dichas figuras. Por esta razón dependiendo de la forma de la figura geométrica formada, esta tendrá un puntaje específico. Cuando un figura geométrica se forma, el area de ella cambiara de color y no podrá utilizarse más en la duración del juego.
+ 
+   Dots se trata de un videojuego multijugador en donde hay un server que controla toda la parte de lógica del juego y varios clientes, unidos por sockets al server, los cuales son los jugadores. El juego inicia cuando hay un mínimo de dos jugadores conectados al server, estos jugadores se conectan desde computadores diferentes. Únicamente pueden jugar dos jugadores al mismo tiempo por lo que los otros jugadores esperan en una cola. Como se mencionaba anteriormente el servidor tiene la tarea de llevar el control del juego, mientras que los clientes (jugadores) se encargan de graficar lo que el servidor les envía y al mismo tiempo envían las acciones que el servidor tiene que hacer para que exista una comunicación lógica del juego entre los dos jugadores.
